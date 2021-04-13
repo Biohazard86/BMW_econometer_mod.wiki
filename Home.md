@@ -8,6 +8,8 @@ I don't know very well but I think that two signals are involved here: the duty 
 
 From the injector pulses we can obtain the litres per minute (hour, or what you want), with the speed we can convert that to litres in 100km (or whatever unit you use, like; MPG, Gallon per coup of tea, or miles per donuts)  
 
+![](https://i.ibb.co/jbjJr0T/imagen.png)
+![](https://i.ibb.co/FD1pPLC/imagen.png)
 
 ![Explain](https://i.ibb.co/KKcydbC/imagen.png)![Explain2](https://i.ibb.co/pd4YBLk/imagen.png)
 
